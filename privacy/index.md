@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy — Sun Path & Shadow
 
-**Last updated: 24 September 2026**
+**Last updated: 8 December 2026**
 
 ## The short version
 
@@ -18,7 +18,7 @@ described below, I do not know which screens you open. The launch checks
 described below do let RevenueCat and Expo count how many anonymous
 installations open the app, but not who you are or what you do in it.
 
-Three things do reach other companies, and all three are named in full below:
+Four things do reach other companies, and all four are named in full below:
 
 - **Every time the app starts**, it checks with **RevenueCat** whether this
   device holds a purchase. That happens for everyone, including people who have
@@ -31,6 +31,9 @@ Three things do reach other companies, and all three are named in full below:
   the launch after a crash, it also carries the text of the error.
 - **When you open the Map screen**, the map tiles come from **Apple Maps** or
   **Google Maps**, and the area you are looking at is part of that request.
+- **When you search for an address** on the Map screen, the words you type are
+  sent to **Apple** (Google on Android) to find the place and name it. Nothing
+  is sent until you search.
 
 Nothing else leaves the device. Your location is not sent to me, the shadow
 calculations run locally, and the camera view is never captured.
@@ -62,9 +65,10 @@ to ask for more precision. On Android the app declares both coarse and fine
 location, but only ever requests balanced accuracy at runtime.
 
 **I never receive your location, and the sun and shadow maths never sends it
-anywhere.** There is no reverse geocoding: the app does not send your position
+anywhere.** Your position is never reverse-geocoded: the app does not send it
 to a naming service to find out which street or town you are in, which is why it
-labels your position simply as your current location. That was deliberate.
+labels your position simply as your current location. That was deliberate. The
+only place the app ever names is one you searched for, described below.
 
 The one exception is the Map screen, described below.
 
@@ -76,20 +80,31 @@ map opens on your position, that area is derived from it. Those requests go to
 Apple or Google directly and are governed by their privacy policies, not mine —
 I never see them.
 
+If you type an address or a place name into the search field, that text goes to
+Apple's geocoding service (Google's on Android), which answers with its
+coordinates. The app then sends those coordinates back to the same service to
+get the area's name — for example "Beyoğlu, İstanbul" — so the title shows
+where the search really landed. Your own location is never sent for this. The
+map moves to the place and the app keeps it as the selected place, on your
+device. I never see the search.
+
 If you would rather no coordinate of yours reached a mapping company, the rest
 of the app works without ever opening that screen.
 
 ### Camera
 
-Used only to show the live view behind the sun-path overlay in the sky screen.
+Used only to show the live view behind the sun-path overlay in the sky screen,
+and to aim the sun-hours and window tools.
 **No photo or video is captured, saved, or transmitted.** The frames are drawn
 to the screen and discarded, and nothing about them is analysed or stored.
 
 ### Motion and compass
 
 Used to work out which way your phone is pointing so the sun can be drawn in the
-right place over the camera view. Read on the device, used immediately, never
-stored and never sent.
+right place over the camera view, and to record the directions you aim at when
+you trace a skyline or mark a window. Read on the device and never sent. A
+skyline you trace or a window you mark is kept in the app's memory only until
+the app closes; it is never saved.
 
 ### Notifications
 
@@ -101,8 +116,8 @@ requested and nothing is sent to a server to deliver them.
 
 ## What is stored on your device
 
-- Your settings — units, time format, theme, language, object height and the
-  reminder switch.
+- Your settings — units, time format, theme, language, object height, the
+  map's object height and the reminder switch.
 - The places you have saved, and the place currently selected, which can be
   your own last position.
 - Whether you have completed the introduction, and when the app last asked for
@@ -156,7 +171,7 @@ privacy policy is at
 ### Third parties and your data
 
 Where this app shares data with a third party — RevenueCat for purchases, Expo
-for app updates, Apple or Google for maps and for payment — I require that they
+for app updates, Apple or Google for maps, address search and payment — I require that they
 provide the same or equal protection of your data as this policy states, and I
 do not permit them to use it for anything beyond providing that service.
 
@@ -245,7 +260,8 @@ Purchase records held by RevenueCat and by Apple or Google are kept according to
 their own policies and their own legal obligations — I cannot delete an Apple or
 Google purchase record, because it is a financial record.
 
-Map requests are Apple's or Google's, and are retained under their policies. I
+Map and address-search requests are Apple's or Google's, and are retained under
+their policies. I
 have no access to them and cannot delete them on your behalf; those companies'
 own privacy tools are the route for that.
 
